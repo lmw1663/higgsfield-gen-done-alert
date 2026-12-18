@@ -1,12 +1,13 @@
 // Shared bits for the popup and the settings page.
 import { intlTag } from "./i18n.js";
 
-export const DEFAULTS = { sound: true, title: true, flash: true, autoSwitch: true, lang: "auto" };
+export const DEFAULTS = { sound: true, title: true, flash: true, autoSwitch: true, banner: true, lang: "auto" };
 
 export const TOGGLES = [
   { key: "autoSwitch", label: "optAutoSwitch", hint: "optAutoSwitchHint" },
   { key: "sound", label: "optSound", hint: "optSoundHint" },
   { key: "title", label: "optTitle", hint: "optTitleHint" },
+  { key: "banner", label: "optBanner", hint: "optBannerHint" },
   { key: "flash", label: "optFlash", hint: "optFlashHint" }
 ];
 

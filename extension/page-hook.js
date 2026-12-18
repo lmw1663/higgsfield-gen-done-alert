@@ -33,7 +33,10 @@
       inheritedType ||
       "";
     if (typeof node.id === "string" && typeof node.status === "string") {
-      out.push({ id: node.id, status: node.status.toLowerCase(), type });
+      const job = { id: node.id, status: node.status.toLowerCase(), type };
+      // created_at (seconds) lets the stats measure how long a generation took.
+      if (typeof node.created_at === "number" && node.created_at > 1e9) job.createdAt = Math.round(node.created_at * 1000);
+      out.push(job);
     }
     // Jobs the server no longer knows (deleted) stop counting as "generating".
     if (Array.isArray(node.missing)) {
@@ -70,6 +73,101 @@
     if (jobs.length) window.postMessage({ source: "hf-notifier", jobs, created: Boolean(created) }, location.origin);
   }
 
+  // ---- Account-wide job stream ----
+  // Higgsfield keeps one Server-Sent Events stream open for the whole account and
+  // sends "job:status_changed" events on it. Reading a copy of it catches jobs that
+  // finish while the user is on a different Higgsfield page than the one that started them.
+  function isJobStream(url) {
+    try {
+      const u = new URL(url, location.href);
+      const ownHost = u.hostname === "higgsfield.ai" || u.hostname.endsWith(".higgsfield.ai");
+      return ownHost && /\/notifications\/stream$/.test(u.pathname);
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function handleStreamEvent(name, data) {
+    if (name !== "job:status_changed" || !data) return;
+    let payload;
+    try {
+      payload = JSON.parse(data);
+    } catch (e) {
+      return;
+    }
+    const jobs = [];
+    const items = Array.isArray(payload) ? payload : [payload];
+    for (const item of items) {
+      if (!item || typeof item !== "object") continue;
+      const id = item.job_id || item.id;
+      if (typeof id !== "string" || typeof item.status !== "string") continue;
+      jobs.push({
+        id,
+        status: item.status.toLowerCase(),
+        type: typeof item.job_set_type === "string" ? item.job_set_type : ""
+      });
+    }
+    if (jobs.length) window.postMessage({ source: "hf-notifier", jobs, via: "stream" }, location.origin);
+  }
+
+  // Minimal SSE parser: events are separated by a blank line; we need "event:" and "data:".
+  function parseEvents(buffer, onEvent) {
+    const normalized = buffer.replace(/\r\n?/g, "\n");
+    const blocks = normalized.split("\n\n");
+    const rest = blocks.pop();
+    for (const block of blocks) {
+      let name = "message";
+      const data = [];
+      for (const line of block.split("\n")) {
+        if (!line || line.startsWith(":")) continue;
+        const colon = line.indexOf(":");
+        const field = colon === -1 ? line : line.slice(0, colon);
+        const value = colon === -1 ? "" : line.slice(colon + 1).replace(/^ /, "");
+        if (field === "event") name = value;
+        else if (field === "data") data.push(value);
+      }
+      onEvent(name, data.join("\n"));
+    }
+    return rest;
+  }
+
+  async function tapStream(response) {
+    if (!response || !response.ok || !response.body) return;
+    window.postMessage({ source: "hf-notifier", streamOpen: true }, location.origin);
+    const reader = response.clone().body.getReader();
+    const decoder = new TextDecoder();
+    let buffer = "";
+    try {
+      for (;;) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        buffer += decoder.decode(value, { stream: true });
+        buffer = parseEvents(buffer, handleStreamEvent);
+        if (buffer.length > 1_000_000) buffer = ""; // never grow without bound
+      }
+    } catch (e) {
+      // The page closed the stream (navigation, reconnect); the next one is tapped again.
+    }
+  }
+
+  // The site may also use EventSource for the same stream.
+  if (typeof window.EventSource === "function") {
+    const OriginalEventSource = window.EventSource;
+    const PatchedEventSource = function (url, config) {
+      const source = new OriginalEventSource(url, config);
+      try {
+        if (isJobStream(String(url))) {
+          window.postMessage({ source: "hf-notifier", streamOpen: true }, location.origin);
+          source.addEventListener("job:status_changed", (e) => handleStreamEvent("job:status_changed", e.data));
+        }
+      } catch (e) {}
+      return source;
+    };
+    PatchedEventSource.prototype = OriginalEventSource.prototype;
+    Object.assign(PatchedEventSource, { CONNECTING: 0, OPEN: 1, CLOSED: 2 });
+    window.EventSource = PatchedEventSource;
+  }
+
   // fetch
   const originalFetch = window.fetch;
   window.fetch = function (...args) {
@@ -77,6 +175,10 @@
     try {
       const input = args[0];
       const url = typeof input === "string" ? input : input && input.url ? input.url : String(input);
+      if (isJobStream(url)) {
+        promise.then(tapStream).catch(() => {});
+        return promise;
+      }
       if (isWatched(url)) {
         const method = (args[1] && args[1].method) || (input && input.method) || "GET";
         const created = isCreation(url, method);

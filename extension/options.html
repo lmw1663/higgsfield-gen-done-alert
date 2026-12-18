@@ -47,6 +47,21 @@
   .plain li { padding: 11px 0; color: var(--ink); }
   .plain li + li { border-top: 1px solid var(--line); }
   .fine { margin: 10px 0 0; color: var(--ink-2); font-size: 12.5px; line-height: 1.55; max-width: 64ch; }
+
+  .totals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 12px; }
+  .total { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-group); padding: 12px 14px; }
+  .total b { display: block; font-size: 24px; line-height: 1.1; font-weight: 650; letter-spacing: -0.02em; }
+  .total span { color: var(--ink-2); font-size: 12px; }
+  .stats-table table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .stats-table th { text-align: left; font-weight: 500; color: var(--ink-2); font-size: 12px; padding: 11px 0 8px; }
+  .stats-table td { padding: 10px 0; border-top: 1px solid var(--line); }
+  .stats-table th:not(:first-child), .stats-table td:not(:first-child) { text-align: right; }
+  .btn-quiet {
+    border: 1px solid var(--line); border-radius: 10px; padding: 8px 14px; background: var(--surface);
+    font-weight: 500; cursor: pointer;
+  }
+  .btn-quiet:hover { border-color: var(--ink-2); }
+  .btn-quiet.armed { border-color: var(--tally); color: var(--tally); }
 </style>
 </head>
 <body>
@@ -85,6 +100,19 @@
       <div class="test-row">
         <button class="btn-solid" id="test" data-i18n="btnTest"></button>
         <p class="note" id="note" role="status"></p>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-stats">
+      <h2 id="h-stats" data-i18n="sectionStats"></h2>
+      <p class="lead" data-i18n="statsLead"></p>
+      <div class="totals" id="totals"></div>
+      <div class="group stats-table" id="statsTable"></div>
+      <p class="fine" id="statsEmpty" data-i18n="statsEmpty" hidden></p>
+      <div class="test-row">
+        <button class="btn-quiet" id="exportCsv" data-i18n="btnExportCsv"></button>
+        <button class="btn-quiet" id="clearStats" data-i18n="btnClearStats"></button>
+        <p class="note" id="statsNote" role="status"></p>
       </div>
     </section>
 

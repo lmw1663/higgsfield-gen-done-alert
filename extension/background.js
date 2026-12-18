@@ -2,7 +2,8 @@
 // taskbar flash and switching to the finished tab.
 import { getTranslator } from "./lib/i18n.js";
 
-const DEFAULTS = { sound: true, title: true, flash: true, autoSwitch: true, lang: "auto" };
+const DEFAULTS = { sound: true, title: true, flash: true, autoSwitch: true, banner: true, lang: "auto" };
+const HISTORY_LIMIT = 3000; // finished jobs kept for the stats page (local only)
 const NOTIFIED_TTL_MS = 6 * 60 * 60 * 1000; // remember notified job ids for 6 hours
 const OWNER_WAIT_MS = 2500; // how long to wait for the tab that started a job
 
@@ -86,7 +87,33 @@ function claimSerial(ids) {
 async function deliver(jobs, tab) {
   const fresh = await claimSerial(jobs.map((j) => j.id));
   const toAlert = jobs.filter((j) => fresh.has(j.id));
-  if (toAlert.length) await alertUser(toAlert, tab);
+  if (!toAlert.length) return;
+  await recordHistory(toAlert);
+  await alertUser(toAlert, tab);
+}
+
+// ---------------------------------------------------------------------------
+// Generation history for the stats page (chrome.storage.local, never sent anywhere)
+// ---------------------------------------------------------------------------
+let historyQueue = Promise.resolve();
+function recordHistory(jobs) {
+  historyQueue = historyQueue
+    .then(async () => {
+      const { history = [] } = await chrome.storage.local.get("history");
+      for (const job of jobs) {
+        history.push({
+          model: job.model || "",
+          kind: job.kind,
+          outcome: job.outcome,
+          startedAt: job.startedAt || 0,
+          endedAt: job.endedAt || Date.now()
+        });
+      }
+      if (history.length > HISTORY_LIMIT) history.splice(0, history.length - HISTORY_LIMIT);
+      await chrome.storage.local.set({ history });
+    })
+    .catch(() => {});
+  return historyQueue;
 }
 
 function onJobsFinished(jobs, tab) {
@@ -118,9 +145,10 @@ function onJobsFinished(jobs, tab) {
 // The alert itself
 // ---------------------------------------------------------------------------
 function describe(jobs, t) {
-  const count = { video: 0, image: 0, other: 0, failed: 0 };
+  const count = { video: 0, image: 0, other: 0, failed: 0, blocked: 0 };
   for (const job of jobs) {
-    if (!job.ok) count.failed += 1;
+    if (job.outcome === "failed") count.failed += 1;
+    else if (job.outcome === "blocked") count.blocked += 1;
     else count[job.kind in count ? job.kind : "other"] += 1;
   }
   const parts = [];
@@ -130,12 +158,11 @@ function describe(jobs, t) {
   const lines = [];
   if (parts.length) lines.push(t("msgDone", parts.join(", ")));
   if (count.failed) lines.push(t("msgFailed", count.failed));
-  const onlyFailed = !parts.length && count.failed > 0;
-  return {
-    title: onlyFailed ? t("titleFailed") : t("titleDone"),
-    message: lines.join(" ") || t("msgGeneric"),
-    ok: !onlyFailed
-  };
+  if (count.blocked) lines.push(t("msgBlocked", count.blocked));
+  const anyDone = parts.length > 0;
+  let title = t("titleDone");
+  if (!anyDone) title = count.blocked && !count.failed ? t("titleBlocked") : t("titleFailed");
+  return { title, message: lines.join(" ") || t("msgGeneric"), ok: anyDone };
 }
 
 async function alertUser(jobs, tab) {
@@ -155,6 +182,15 @@ async function alertUser(jobs, tab) {
   await chrome.storage.session.set({ lastDone: { at: Date.now(), ok } });
 
   if (settings.sound) playSound(ok ? "success" : "fail");
+
+  if (settings.banner) {
+    // Shown inside every open Higgsfield tab, so it is seen even when the OS hides notifications.
+    const { hfTabs = {} } = await chrome.storage.session.get("hfTabs");
+    const banner = { kind: "hf-banner", title, message, ok, closeLabel: t("bannerClose") };
+    for (const tabId of Object.keys(hfTabs)) {
+      chrome.tabs.sendMessage(Number(tabId), banner).catch(() => {});
+    }
+  }
 
   if (!tab) return id;
   await chrome.storage.session.set({ [`n_${id}`]: { tabId: tab.id, windowId: tab.windowId } });
@@ -233,7 +269,15 @@ chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
     const jobs = msg.jobs
       .filter((j) => j && typeof j.id === "string")
       .slice(0, 100)
-      .map((j) => ({ id: j.id, ok: Boolean(j.ok), kind: String(j.kind || "other"), owned: Boolean(j.owned) }));
+      .map((j) => ({
+        id: j.id,
+        outcome: ["ok", "failed", "blocked"].includes(j.outcome) ? j.outcome : "ok",
+        kind: ["video", "image", "other"].includes(j.kind) ? j.kind : "other",
+        model: String(j.model || "").slice(0, 80),
+        owned: Boolean(j.owned),
+        startedAt: Number(j.startedAt) || 0,
+        endedAt: Number(j.endedAt) || Date.now()
+      }));
     onJobsFinished(jobs, tab);
     return;
   }
@@ -257,7 +301,7 @@ chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
   }
 
   if (msg.kind === "test") {
-    alertUser([{ id: `test-${Date.now()}`, ok: true, kind: "video" }], null).then(
+    alertUser([{ id: `test-${Date.now()}`, outcome: "ok", kind: "video" }], null).then(
       (id) => sendResponse({ ok: Boolean(id) }),
       (err) => sendResponse({ ok: false, error: String(err) })
     );

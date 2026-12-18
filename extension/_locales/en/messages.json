@@ -132,10 +132,70 @@
     "message": "Privacy"
   },
   "privacyBody": {
-    "message": "Runs only on higgsfield.ai. It reads the job state (id and progress) the page already receives, keeps it in memory, and sends nothing anywhere. Only your settings are saved, in Chrome sync storage."
+    "message": "Runs only on higgsfield.ai. It reads the job state (id, progress and model) the page already receives and sends nothing anywhere. Your settings are saved in Chrome sync storage; the generation history used for stats (model, times, result) stays in this browser only and can be cleared above."
   },
   "unofficial": {
     "message": "Unofficial extension. Not affiliated with or endorsed by Higgsfield."
+  },
+  "titleBlocked": {
+    "message": "⛔ Higgsfield blocked a generation"
+  },
+  "msgBlocked": {
+    "message": "$1 stopped by Higgsfield's content filter. Credits usually come back automatically."
+  },
+  "bannerClose": {
+    "message": "Close"
+  },
+  "optBanner": {
+    "message": "Show a banner on Higgsfield"
+  },
+  "optBannerHint": {
+    "message": "Visible even when Windows or macOS hides notifications"
+  },
+  "sectionStats": {
+    "message": "Your generations"
+  },
+  "statsLead": {
+    "message": "Counted from alerts on this computer. Stored only in this browser."
+  },
+  "statsToday": {
+    "message": "Today"
+  },
+  "statsWeek": {
+    "message": "Last 7 days"
+  },
+  "statsAll": {
+    "message": "All time"
+  },
+  "colModel": {
+    "message": "Model"
+  },
+  "colCount": {
+    "message": "Finished"
+  },
+  "colAvg": {
+    "message": "Average time"
+  },
+  "colIssues": {
+    "message": "Failed or blocked"
+  },
+  "modelOther": {
+    "message": "Other"
+  },
+  "statsEmpty": {
+    "message": "No generations yet. Your first finished job will show up here."
+  },
+  "btnExportCsv": {
+    "message": "Export CSV"
+  },
+  "btnClearStats": {
+    "message": "Clear history"
+  },
+  "clearConfirm": {
+    "message": "Click again to clear"
+  },
+  "statsCleared": {
+    "message": "History cleared."
   },
   "welcomeTitle": {
     "message": "Installed. You're ready."

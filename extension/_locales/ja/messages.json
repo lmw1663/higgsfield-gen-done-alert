@@ -132,10 +132,70 @@
     "message": "プライバシー"
   },
   "privacyBody": {
-    "message": "higgsfield.ai でのみ動作します。ページが受け取るジョブの状態（IDと進行状況）をメモリ上で確認するだけで、データを外部に送信しません。保存されるのは設定のみ（Chrome同期ストレージ）です。"
+    "message": "higgsfield.ai でのみ動作します。ページが受け取るジョブの状態（ID、進行状況、モデル）を確認するだけで、データを外部に送信しません。設定はChrome同期ストレージに、統計用の生成記録（モデル、時刻、結果）はこのブラウザにのみ保存され、上で消去できます。"
   },
   "unofficial": {
     "message": "非公式の拡張機能で、Higgsfieldとの提携や承認はありません。"
+  },
+  "titleBlocked": {
+    "message": "⛔ Higgsfieldが生成をブロック"
+  },
+  "msgBlocked": {
+    "message": "$1件がHiggsfieldのフィルターでブロックされました。クレジットは通常自動で返還されます。"
+  },
+  "bannerClose": {
+    "message": "閉じる"
+  },
+  "optBanner": {
+    "message": "Higgsfieldの画面にバナーを表示"
+  },
+  "optBannerHint": {
+    "message": "OSが通知を隠していても画面内に表示されます"
+  },
+  "sectionStats": {
+    "message": "生成の記録"
+  },
+  "statsLead": {
+    "message": "このPCで受け取った通知をもとに集計します。このブラウザにのみ保存されます。"
+  },
+  "statsToday": {
+    "message": "今日"
+  },
+  "statsWeek": {
+    "message": "過去7日間"
+  },
+  "statsAll": {
+    "message": "すべて"
+  },
+  "colModel": {
+    "message": "モデル"
+  },
+  "colCount": {
+    "message": "完了"
+  },
+  "colAvg": {
+    "message": "平均所要時間"
+  },
+  "colIssues": {
+    "message": "失敗・ブロック"
+  },
+  "modelOther": {
+    "message": "その他"
+  },
+  "statsEmpty": {
+    "message": "まだ記録がありません。最初の生成が終わるとここに表示されます。"
+  },
+  "btnExportCsv": {
+    "message": "CSVを書き出す"
+  },
+  "btnClearStats": {
+    "message": "記録を消去"
+  },
+  "clearConfirm": {
+    "message": "もう一度押すと消去します"
+  },
+  "statsCleared": {
+    "message": "記録を消去しました。"
   },
   "welcomeTitle": {
     "message": "インストール完了。すぐに使えます。"

@@ -132,10 +132,70 @@
     "message": "Privacidad"
   },
   "privacyBody": {
-    "message": "Solo funciona en higgsfield.ai. Lee en memoria el estado de los trabajos (id y progreso) que la página ya recibe y no envía nada a ningún sitio. Solo se guardan tus ajustes, en el almacenamiento sincronizado de Chrome."
+    "message": "Solo funciona en higgsfield.ai. Lee el estado de los trabajos (id, progreso y modelo) que la página ya recibe y no envía nada a ningún sitio. Los ajustes se guardan en el almacenamiento sincronizado de Chrome; el historial para las estadísticas (modelo, horas, resultado) se queda solo en este navegador y puedes borrarlo arriba."
   },
   "unofficial": {
     "message": "Extensión no oficial. Sin afiliación ni respaldo de Higgsfield."
+  },
+  "titleBlocked": {
+    "message": "⛔ Higgsfield bloqueó una generación"
+  },
+  "msgBlocked": {
+    "message": "$1 detenida(s) por el filtro de contenido de Higgsfield. Los créditos suelen devolverse solos."
+  },
+  "bannerClose": {
+    "message": "Cerrar"
+  },
+  "optBanner": {
+    "message": "Mostrar un aviso en Higgsfield"
+  },
+  "optBannerHint": {
+    "message": "Se ve aunque Windows o macOS oculten las notificaciones"
+  },
+  "sectionStats": {
+    "message": "Tus generaciones"
+  },
+  "statsLead": {
+    "message": "Se cuenta a partir de los avisos de este equipo. Solo se guarda en este navegador."
+  },
+  "statsToday": {
+    "message": "Hoy"
+  },
+  "statsWeek": {
+    "message": "Últimos 7 días"
+  },
+  "statsAll": {
+    "message": "Total"
+  },
+  "colModel": {
+    "message": "Modelo"
+  },
+  "colCount": {
+    "message": "Terminadas"
+  },
+  "colAvg": {
+    "message": "Tiempo medio"
+  },
+  "colIssues": {
+    "message": "Fallidas o bloqueadas"
+  },
+  "modelOther": {
+    "message": "Otros"
+  },
+  "statsEmpty": {
+    "message": "Aún no hay generaciones. La primera que termine aparecerá aquí."
+  },
+  "btnExportCsv": {
+    "message": "Exportar CSV"
+  },
+  "btnClearStats": {
+    "message": "Borrar historial"
+  },
+  "clearConfirm": {
+    "message": "Haz clic otra vez para borrar"
+  },
+  "statsCleared": {
+    "message": "Historial borrado."
   },
   "welcomeTitle": {
     "message": "Instalada. Ya puedes usarla."

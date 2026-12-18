@@ -132,10 +132,70 @@
     "message": "隐私"
   },
   "privacyBody": {
-    "message": "仅在 higgsfield.ai 上运行。只在内存中读取页面已收到的任务状态（ID 和进度），不会向任何地方发送数据。仅设置保存在 Chrome 同步存储中。"
+    "message": "仅在 higgsfield.ai 上运行。只读取页面已收到的任务状态（ID、进度和模型），不会向任何地方发送数据。设置保存在 Chrome 同步存储中；用于统计的生成记录（模型、时间、结果）仅保存在此浏览器中，可在上方清除。"
   },
   "unofficial": {
     "message": "非官方扩展，与 Higgsfield 无隶属或认可关系。"
+  },
+  "titleBlocked": {
+    "message": "⛔ Higgsfield 拦截了生成"
+  },
+  "msgBlocked": {
+    "message": "$1 个被 Higgsfield 的内容过滤拦截。积分通常会自动退回。"
+  },
+  "bannerClose": {
+    "message": "关闭"
+  },
+  "optBanner": {
+    "message": "在 Higgsfield 页面显示横幅"
+  },
+  "optBannerHint": {
+    "message": "即使系统隐藏了通知，也会在页面内显示"
+  },
+  "sectionStats": {
+    "message": "生成统计"
+  },
+  "statsLead": {
+    "message": "根据这台电脑收到的提醒统计，仅保存在此浏览器中。"
+  },
+  "statsToday": {
+    "message": "今天"
+  },
+  "statsWeek": {
+    "message": "最近 7 天"
+  },
+  "statsAll": {
+    "message": "全部"
+  },
+  "colModel": {
+    "message": "模型"
+  },
+  "colCount": {
+    "message": "完成"
+  },
+  "colAvg": {
+    "message": "平均用时"
+  },
+  "colIssues": {
+    "message": "失败或拦截"
+  },
+  "modelOther": {
+    "message": "其他"
+  },
+  "statsEmpty": {
+    "message": "还没有记录。第一次生成完成后会显示在这里。"
+  },
+  "btnExportCsv": {
+    "message": "导出 CSV"
+  },
+  "btnClearStats": {
+    "message": "清除记录"
+  },
+  "clearConfirm": {
+    "message": "再点一次即可清除"
+  },
+  "statsCleared": {
+    "message": "记录已清除。"
   },
   "welcomeTitle": {
     "message": "安装完成，可以开始使用了。"

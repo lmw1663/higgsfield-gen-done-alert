@@ -132,10 +132,70 @@
     "message": "Datenschutz"
   },
   "privacyBody": {
-    "message": "Läuft nur auf higgsfield.ai. Liest im Speicher den Auftragsstatus (ID und Fortschritt), den die Seite ohnehin erhält, und sendet nichts irgendwohin. Nur deine Einstellungen werden im Chrome-Sync-Speicher gesichert."
+    "message": "Läuft nur auf higgsfield.ai. Liest den Auftragsstatus (ID, Fortschritt und Modell), den die Seite ohnehin erhält, und sendet nichts irgendwohin. Einstellungen liegen im Chrome-Sync-Speicher; der Verlauf für die Statistik (Modell, Zeiten, Ergebnis) bleibt nur in diesem Browser und lässt sich oben löschen."
   },
   "unofficial": {
     "message": "Inoffizielle Erweiterung, nicht mit Higgsfield verbunden oder von Higgsfield unterstützt."
+  },
+  "titleBlocked": {
+    "message": "⛔ Higgsfield hat eine Generierung blockiert"
+  },
+  "msgBlocked": {
+    "message": "$1 vom Inhaltsfilter von Higgsfield gestoppt. Credits werden meist automatisch erstattet."
+  },
+  "bannerClose": {
+    "message": "Schließen"
+  },
+  "optBanner": {
+    "message": "Banner auf Higgsfield anzeigen"
+  },
+  "optBannerHint": {
+    "message": "Sichtbar, auch wenn Windows oder macOS Mitteilungen ausblendet"
+  },
+  "sectionStats": {
+    "message": "Deine Generierungen"
+  },
+  "statsLead": {
+    "message": "Gezählt aus den Hinweisen auf diesem Computer. Nur in diesem Browser gespeichert."
+  },
+  "statsToday": {
+    "message": "Heute"
+  },
+  "statsWeek": {
+    "message": "Letzte 7 Tage"
+  },
+  "statsAll": {
+    "message": "Insgesamt"
+  },
+  "colModel": {
+    "message": "Modell"
+  },
+  "colCount": {
+    "message": "Fertig"
+  },
+  "colAvg": {
+    "message": "Ø Dauer"
+  },
+  "colIssues": {
+    "message": "Fehler oder blockiert"
+  },
+  "modelOther": {
+    "message": "Sonstige"
+  },
+  "statsEmpty": {
+    "message": "Noch keine Generierungen. Die erste fertige erscheint hier."
+  },
+  "btnExportCsv": {
+    "message": "Als CSV exportieren"
+  },
+  "btnClearStats": {
+    "message": "Verlauf löschen"
+  },
+  "clearConfirm": {
+    "message": "Zum Löschen erneut klicken"
+  },
+  "statsCleared": {
+    "message": "Verlauf gelöscht."
   },
   "welcomeTitle": {
     "message": "Installiert. Du kannst loslegen."

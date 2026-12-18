@@ -132,10 +132,70 @@
     "message": "개인정보"
   },
   "privacyBody": {
-    "message": "higgsfield.ai에서만 동작해요. 페이지가 이미 받는 작업 상태(작업 id와 진행 상태)만 메모리에서 확인하고, 어떤 데이터도 외부로 보내지 않아요. 설정값만 Chrome 동기화 저장소에 저장돼요."
+    "message": "higgsfield.ai에서만 동작해요. 페이지가 이미 받는 작업 상태(작업 id, 진행 상태, 모델)만 확인하고, 어떤 데이터도 외부로 보내지 않아요. 설정값은 Chrome 동기화 저장소에, 통계용 생성 기록(모델, 시각, 결과)은 이 브라우저에만 저장되고 위에서 지울 수 있어요."
   },
   "unofficial": {
     "message": "비공식 확장이며 Higgsfield와 제휴하거나 승인받지 않았어요."
+  },
+  "titleBlocked": {
+    "message": "⛔ Higgsfield 생성 차단됨"
+  },
+  "msgBlocked": {
+    "message": "$1개가 Higgsfield 필터에 걸려 차단됐어요. 크레딧은 보통 자동으로 돌려받아요."
+  },
+  "bannerClose": {
+    "message": "닫기"
+  },
+  "optBanner": {
+    "message": "Higgsfield 화면에 배너 표시"
+  },
+  "optBannerHint": {
+    "message": "윈도우·맥이 알림을 숨겨도 화면 안에 보여요"
+  },
+  "sectionStats": {
+    "message": "생성 통계"
+  },
+  "statsLead": {
+    "message": "이 컴퓨터에서 받은 알림을 기준으로 세요. 이 브라우저에만 저장돼요."
+  },
+  "statsToday": {
+    "message": "오늘"
+  },
+  "statsWeek": {
+    "message": "최근 7일"
+  },
+  "statsAll": {
+    "message": "전체"
+  },
+  "colModel": {
+    "message": "모델"
+  },
+  "colCount": {
+    "message": "완료"
+  },
+  "colAvg": {
+    "message": "평균 소요 시간"
+  },
+  "colIssues": {
+    "message": "실패·차단"
+  },
+  "modelOther": {
+    "message": "기타"
+  },
+  "statsEmpty": {
+    "message": "아직 기록이 없어요. 첫 생성이 끝나면 여기에 나타나요."
+  },
+  "btnExportCsv": {
+    "message": "CSV 내보내기"
+  },
+  "btnClearStats": {
+    "message": "기록 지우기"
+  },
+  "clearConfirm": {
+    "message": "한 번 더 누르면 지워져요"
+  },
+  "statsCleared": {
+    "message": "기록을 지웠어요."
   },
   "welcomeTitle": {
     "message": "설치했어요. 바로 쓸 수 있어요."

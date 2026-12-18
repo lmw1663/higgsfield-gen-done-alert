@@ -132,10 +132,70 @@
     "message": "隱私權"
   },
   "privacyBody": {
-    "message": "僅在 higgsfield.ai 上執行。只在記憶體中讀取頁面已收到的作業狀態（ID 與進度），不會向任何地方傳送資料。僅設定儲存在 Chrome 同步儲存空間。"
+    "message": "僅在 higgsfield.ai 上執行。只讀取頁面已收到的作業狀態（ID、進度和模型），不會向任何地方傳送資料。設定儲存在 Chrome 同步儲存空間；用於統計的生成紀錄（模型、時間、結果）僅儲存在此瀏覽器中，可在上方清除。"
   },
   "unofficial": {
     "message": "非官方擴充功能，與 Higgsfield 無隸屬或認可關係。"
+  },
+  "titleBlocked": {
+    "message": "⛔ Higgsfield 已封鎖生成"
+  },
+  "msgBlocked": {
+    "message": "$1 個被 Higgsfield 的內容過濾封鎖。點數通常會自動退回。"
+  },
+  "bannerClose": {
+    "message": "關閉"
+  },
+  "optBanner": {
+    "message": "在 Higgsfield 頁面顯示橫幅"
+  },
+  "optBannerHint": {
+    "message": "即使系統隱藏了通知，也會在頁面內顯示"
+  },
+  "sectionStats": {
+    "message": "生成統計"
+  },
+  "statsLead": {
+    "message": "根據這台電腦收到的通知統計，僅儲存在此瀏覽器中。"
+  },
+  "statsToday": {
+    "message": "今天"
+  },
+  "statsWeek": {
+    "message": "最近 7 天"
+  },
+  "statsAll": {
+    "message": "全部"
+  },
+  "colModel": {
+    "message": "模型"
+  },
+  "colCount": {
+    "message": "完成"
+  },
+  "colAvg": {
+    "message": "平均耗時"
+  },
+  "colIssues": {
+    "message": "失敗或封鎖"
+  },
+  "modelOther": {
+    "message": "其他"
+  },
+  "statsEmpty": {
+    "message": "還沒有紀錄。第一次生成完成後會顯示在這裡。"
+  },
+  "btnExportCsv": {
+    "message": "匯出 CSV"
+  },
+  "btnClearStats": {
+    "message": "清除紀錄"
+  },
+  "clearConfirm": {
+    "message": "再按一次即可清除"
+  },
+  "statsCleared": {
+    "message": "紀錄已清除。"
   },
   "welcomeTitle": {
     "message": "安裝完成，可以開始使用了。"

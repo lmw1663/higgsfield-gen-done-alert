@@ -132,10 +132,70 @@
     "message": "Privacy"
   },
   "privacyBody": {
-    "message": "Funziona solo su higgsfield.ai. Legge in memoria lo stato dei lavori (id e avanzamento) che la pagina riceve già e non invia nulla. Vengono salvate solo le impostazioni, nell'archivio sincronizzato di Chrome."
+    "message": "Funziona solo su higgsfield.ai. Legge lo stato dei lavori (id, avanzamento e modello) che la pagina riceve già e non invia nulla. Le impostazioni sono nell'archivio sincronizzato di Chrome; la cronologia per le statistiche (modello, orari, esito) resta solo in questo browser e si può cancellare qui sopra."
   },
   "unofficial": {
     "message": "Estensione non ufficiale, non affiliata né approvata da Higgsfield."
+  },
+  "titleBlocked": {
+    "message": "⛔ Higgsfield ha bloccato una generazione"
+  },
+  "msgBlocked": {
+    "message": "$1 bloccata/e dal filtro dei contenuti di Higgsfield. I crediti di solito vengono restituiti in automatico."
+  },
+  "bannerClose": {
+    "message": "Chiudi"
+  },
+  "optBanner": {
+    "message": "Mostra un banner su Higgsfield"
+  },
+  "optBannerHint": {
+    "message": "Visibile anche se Windows o macOS nasconde le notifiche"
+  },
+  "sectionStats": {
+    "message": "Le tue generazioni"
+  },
+  "statsLead": {
+    "message": "Calcolato dagli avvisi su questo computer. Salvato solo in questo browser."
+  },
+  "statsToday": {
+    "message": "Oggi"
+  },
+  "statsWeek": {
+    "message": "Ultimi 7 giorni"
+  },
+  "statsAll": {
+    "message": "In totale"
+  },
+  "colModel": {
+    "message": "Modello"
+  },
+  "colCount": {
+    "message": "Completate"
+  },
+  "colAvg": {
+    "message": "Tempo medio"
+  },
+  "colIssues": {
+    "message": "Non riuscite o bloccate"
+  },
+  "modelOther": {
+    "message": "Altro"
+  },
+  "statsEmpty": {
+    "message": "Nessuna generazione per ora. La prima completata comparirà qui."
+  },
+  "btnExportCsv": {
+    "message": "Esporta CSV"
+  },
+  "btnClearStats": {
+    "message": "Cancella cronologia"
+  },
+  "clearConfirm": {
+    "message": "Fai clic di nuovo per cancellare"
+  },
+  "statsCleared": {
+    "message": "Cronologia cancellata."
   },
   "welcomeTitle": {
     "message": "Installata. Puoi iniziare."

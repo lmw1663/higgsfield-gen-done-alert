@@ -132,10 +132,70 @@
     "message": "Confidentialité"
   },
   "privacyBody": {
-    "message": "Fonctionne uniquement sur higgsfield.ai. Lit en mémoire l'état des tâches (id et progression) que la page reçoit déjà, et n'envoie rien nulle part. Seuls vos paramètres sont enregistrés, dans le stockage synchronisé de Chrome."
+    "message": "Fonctionne uniquement sur higgsfield.ai. Lit l'état des tâches (id, progression et modèle) que la page reçoit déjà, et n'envoie rien nulle part. Les paramètres sont dans le stockage synchronisé de Chrome ; l'historique utilisé pour les statistiques (modèle, heures, résultat) reste dans ce navigateur et peut être effacé plus haut."
   },
   "unofficial": {
     "message": "Extension non officielle, sans affiliation ni approbation de Higgsfield."
+  },
+  "titleBlocked": {
+    "message": "⛔ Higgsfield a bloqué une génération"
+  },
+  "msgBlocked": {
+    "message": "$1 arrêtée(s) par le filtre de contenu de Higgsfield. Les crédits sont généralement remboursés automatiquement."
+  },
+  "bannerClose": {
+    "message": "Fermer"
+  },
+  "optBanner": {
+    "message": "Afficher une bannière sur Higgsfield"
+  },
+  "optBannerHint": {
+    "message": "Visible même si Windows ou macOS masque les notifications"
+  },
+  "sectionStats": {
+    "message": "Vos générations"
+  },
+  "statsLead": {
+    "message": "Calculé à partir des alertes de cet ordinateur. Stocké uniquement dans ce navigateur."
+  },
+  "statsToday": {
+    "message": "Aujourd'hui"
+  },
+  "statsWeek": {
+    "message": "7 derniers jours"
+  },
+  "statsAll": {
+    "message": "Au total"
+  },
+  "colModel": {
+    "message": "Modèle"
+  },
+  "colCount": {
+    "message": "Terminées"
+  },
+  "colAvg": {
+    "message": "Durée moyenne"
+  },
+  "colIssues": {
+    "message": "Échecs ou blocages"
+  },
+  "modelOther": {
+    "message": "Autres"
+  },
+  "statsEmpty": {
+    "message": "Aucune génération pour l'instant. La première terminée apparaîtra ici."
+  },
+  "btnExportCsv": {
+    "message": "Exporter en CSV"
+  },
+  "btnClearStats": {
+    "message": "Effacer l'historique"
+  },
+  "clearConfirm": {
+    "message": "Cliquez à nouveau pour effacer"
+  },
+  "statsCleared": {
+    "message": "Historique effacé."
   },
   "welcomeTitle": {
     "message": "Installée. Vous pouvez commencer."
