@@ -1,0 +1,155 @@
+{
+  "extName": {
+    "message": "Avviso di generazione completata per Higgsfield"
+  },
+  "extShortName": {
+    "message": "Avviso generazione"
+  },
+  "extDescription": {
+    "message": "Notifica desktop, suono e segno nella scheda quando la tua immagine o il tuo video Higgsfield è pronto. Non ufficiale."
+  },
+  "titleDone": {
+    "message": "✅ Generazione Higgsfield completata"
+  },
+  "titleFailed": {
+    "message": "❌ Generazione Higgsfield non riuscita"
+  },
+  "countVideo": {
+    "message": "$1 video"
+  },
+  "countImage": {
+    "message": "$1 immagine/i"
+  },
+  "countOther": {
+    "message": "$1 risultato/i"
+  },
+  "msgDone": {
+    "message": "$1 pronto/i."
+  },
+  "msgFailed": {
+    "message": "$1 non riuscito/i."
+  },
+  "msgGeneric": {
+    "message": "La tua generazione è pronta."
+  },
+  "clickToOpen": {
+    "message": "Fai clic per aprire la scheda Higgsfield"
+  },
+  "statusRendering": {
+    "message": "$1 in generazione"
+  },
+  "statusIdle": {
+    "message": "Nessuna generazione in corso"
+  },
+  "statusTabs": {
+    "message": "Controllo $1 scheda/e Higgsfield"
+  },
+  "statusNoTab": {
+    "message": "Nessuna scheda Higgsfield aperta"
+  },
+  "statusNoTabHint": {
+    "message": "Apri Higgsfield e avvia una generazione. Ti avviseremo al termine."
+  },
+  "btnOpenHiggsfield": {
+    "message": "Apri Higgsfield"
+  },
+  "lastDone": {
+    "message": "Ultima completata $1"
+  },
+  "sectionAlerts": {
+    "message": "Avvisami anche con"
+  },
+  "optSound": {
+    "message": "Suono"
+  },
+  "optSoundHint": {
+    "message": "Un breve suono al termine o in caso di errore"
+  },
+  "optTitle": {
+    "message": "Segna il titolo della scheda"
+  },
+  "optTitleHint": {
+    "message": "Aggiunge ✅ o ❌ finché non guardi la scheda"
+  },
+  "optFlash": {
+    "message": "Fai lampeggiare la barra delle applicazioni"
+  },
+  "optFlashHint": {
+    "message": "Solo quando non stai guardando Chrome"
+  },
+  "optAutoSwitch": {
+    "message": "Passa alla scheda completata"
+  },
+  "optAutoSwitchHint": {
+    "message": "Se sei su un'altra scheda di Chrome, passa a quella completata"
+  },
+  "btnTest": {
+    "message": "Invia un avviso di prova"
+  },
+  "testSent": {
+    "message": "Avviso di prova inviato. Se non l'hai visto, controlla Risoluzione problemi nelle impostazioni."
+  },
+  "testFailed": {
+    "message": "Chrome non è riuscito a mostrare l'avviso. Verifica che le notifiche di Chrome siano consentite."
+  },
+  "btnSettings": {
+    "message": "Impostazioni"
+  },
+  "settingsTitle": {
+    "message": "Impostazioni"
+  },
+  "sectionLanguage": {
+    "message": "Lingua"
+  },
+  "langHint": {
+    "message": "Usata per gli avvisi e per queste schermate."
+  },
+  "langAuto": {
+    "message": "Automatica (lingua del browser)"
+  },
+  "alertsLead": {
+    "message": "La notifica desktop è sempre attiva. Scegli cosa la accompagna."
+  },
+  "sectionTest": {
+    "message": "Verifica gli avvisi"
+  },
+  "testHint": {
+    "message": "Inviane uno ora per vedere come appare su questo computer."
+  },
+  "troubleTitle": {
+    "message": "Risoluzione problemi"
+  },
+  "troubleWin": {
+    "message": "Windows: Impostazioni › Sistema › Notifiche. Attiva Google Chrome e disattiva Non disturbare."
+  },
+  "troubleMac": {
+    "message": "macOS: Impostazioni di Sistema › Notifiche › Google Chrome. Attiva Consenti notifiche."
+  },
+  "troubleReload": {
+    "message": "Ancora nessun avviso? Ricarica una volta la scheda Higgsfield."
+  },
+  "privacyTitle": {
+    "message": "Privacy"
+  },
+  "privacyBody": {
+    "message": "Funziona solo su higgsfield.ai. Legge in memoria lo stato dei lavori (id e avanzamento) che la pagina riceve già e non invia nulla. Vengono salvate solo le impostazioni, nell'archivio sincronizzato di Chrome."
+  },
+  "unofficial": {
+    "message": "Estensione non ufficiale, non affiliata né approvata da Higgsfield."
+  },
+  "welcomeTitle": {
+    "message": "Installata. Puoi iniziare."
+  },
+  "welcomeLead": {
+    "message": "Tieni aperta una scheda Higgsfield in Chrome. Quando un'immagine o un video è pronto, ricevi un avviso anche se stai lavorando in un'altra scheda o app."
+  },
+  "welcomeStep1": {
+    "message": "Invia un avviso di prova per vederlo su questo computer."
+  },
+  "welcomeStep2": {
+    "message": "Avvia una generazione su Higgsfield. Anche le schede già aperte vengono controllate."
+  },
+  "welcomeStep3": {
+    "message": "Fissa l'estensione dall'icona del puzzle per vedere lo stato con un clic."
+  }
+}

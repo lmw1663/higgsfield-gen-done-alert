@@ -1,0 +1,155 @@
+{
+  "extName": {
+    "message": "Aviso de geração concluída para Higgsfield"
+  },
+  "extShortName": {
+    "message": "Aviso de geração"
+  },
+  "extDescription": {
+    "message": "Alerta na área de trabalho, som e marca na aba quando sua imagem ou vídeo do Higgsfield fica pronto. Não oficial."
+  },
+  "titleDone": {
+    "message": "✅ Geração do Higgsfield concluída"
+  },
+  "titleFailed": {
+    "message": "❌ Falha na geração do Higgsfield"
+  },
+  "countVideo": {
+    "message": "$1 vídeo(s)"
+  },
+  "countImage": {
+    "message": "$1 imagem(ns)"
+  },
+  "countOther": {
+    "message": "$1 resultado(s)"
+  },
+  "msgDone": {
+    "message": "$1 pronto(s)."
+  },
+  "msgFailed": {
+    "message": "$1 falhou/falharam."
+  },
+  "msgGeneric": {
+    "message": "Sua geração está pronta."
+  },
+  "clickToOpen": {
+    "message": "Clique para abrir a aba do Higgsfield"
+  },
+  "statusRendering": {
+    "message": "Gerando $1"
+  },
+  "statusIdle": {
+    "message": "Nada sendo gerado agora"
+  },
+  "statusTabs": {
+    "message": "Acompanhando $1 aba(s) do Higgsfield"
+  },
+  "statusNoTab": {
+    "message": "Nenhuma aba do Higgsfield aberta"
+  },
+  "statusNoTabHint": {
+    "message": "Abra o Higgsfield e inicie uma geração. Você será avisado quando terminar."
+  },
+  "btnOpenHiggsfield": {
+    "message": "Abrir o Higgsfield"
+  },
+  "lastDone": {
+    "message": "Última concluída $1"
+  },
+  "sectionAlerts": {
+    "message": "Também me avisar com"
+  },
+  "optSound": {
+    "message": "Som"
+  },
+  "optSoundHint": {
+    "message": "Um toque curto ao concluir ou falhar"
+  },
+  "optTitle": {
+    "message": "Marcar o título da aba"
+  },
+  "optTitleHint": {
+    "message": "Adiciona ✅ ou ❌ até você olhar a aba"
+  },
+  "optFlash": {
+    "message": "Piscar a barra de tarefas"
+  },
+  "optFlashHint": {
+    "message": "Só quando você não está olhando o Chrome"
+  },
+  "optAutoSwitch": {
+    "message": "Mudar para a aba concluída"
+  },
+  "optAutoSwitchHint": {
+    "message": "Se você estiver em outra aba do Chrome, muda para a que terminou"
+  },
+  "btnTest": {
+    "message": "Enviar um alerta de teste"
+  },
+  "testSent": {
+    "message": "Alerta de teste enviado. Se não apareceu, veja Solução de problemas nas configurações."
+  },
+  "testFailed": {
+    "message": "O Chrome não conseguiu mostrar o alerta. Verifique se as notificações do Chrome estão permitidas."
+  },
+  "btnSettings": {
+    "message": "Configurações"
+  },
+  "settingsTitle": {
+    "message": "Configurações"
+  },
+  "sectionLanguage": {
+    "message": "Idioma"
+  },
+  "langHint": {
+    "message": "Usado nos alertas e nestas telas."
+  },
+  "langAuto": {
+    "message": "Automático (idioma do navegador)"
+  },
+  "alertsLead": {
+    "message": "O alerta na área de trabalho fica sempre ativo. Escolha o que vem junto."
+  },
+  "sectionTest": {
+    "message": "Verificar alertas"
+  },
+  "testHint": {
+    "message": "Envie um agora para ver como aparece neste computador."
+  },
+  "troubleTitle": {
+    "message": "Solução de problemas"
+  },
+  "troubleWin": {
+    "message": "Windows: Configurações › Sistema › Notificações. Ative o Google Chrome e desative Não incomodar."
+  },
+  "troubleMac": {
+    "message": "macOS: Ajustes do Sistema › Notificações › Google Chrome. Ative Permitir notificações."
+  },
+  "troubleReload": {
+    "message": "Ainda sem alerta? Recarregue a aba do Higgsfield uma vez."
+  },
+  "privacyTitle": {
+    "message": "Privacidade"
+  },
+  "privacyBody": {
+    "message": "Funciona só em higgsfield.ai. Lê na memória o status dos trabalhos (id e progresso) que a página já recebe e não envia nada para lugar nenhum. Só suas configurações são salvas, no armazenamento sincronizado do Chrome."
+  },
+  "unofficial": {
+    "message": "Extensão não oficial, sem afiliação ou aprovação do Higgsfield."
+  },
+  "welcomeTitle": {
+    "message": "Instalada. Pode começar."
+  },
+  "welcomeLead": {
+    "message": "Deixe uma aba do Higgsfield aberta no Chrome. Quando uma imagem ou vídeo terminar, você recebe um alerta, mesmo em outra aba ou aplicativo."
+  },
+  "welcomeStep1": {
+    "message": "Envie um alerta de teste para vê-lo neste computador."
+  },
+  "welcomeStep2": {
+    "message": "Inicie uma geração no Higgsfield. As abas que já estavam abertas também são acompanhadas."
+  },
+  "welcomeStep3": {
+    "message": "Fixe a extensão pelo ícone de quebra-cabeça para ver o status com um clique."
+  }
+}

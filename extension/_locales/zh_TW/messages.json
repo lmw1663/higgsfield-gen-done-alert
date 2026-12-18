@@ -1,0 +1,155 @@
+{
+  "extName": {
+    "message": "生成完成通知 for Higgsfield"
+  },
+  "extShortName": {
+    "message": "生成完成通知"
+  },
+  "extDescription": {
+    "message": "Higgsfield 圖片或影片生成完成後，以桌面通知、提示音和分頁標記提醒你。非官方擴充功能，與 Higgsfield 無關。"
+  },
+  "titleDone": {
+    "message": "✅ Higgsfield 生成完成"
+  },
+  "titleFailed": {
+    "message": "❌ Higgsfield 生成失敗"
+  },
+  "countVideo": {
+    "message": "影片 $1 部"
+  },
+  "countImage": {
+    "message": "圖片 $1 張"
+  },
+  "countOther": {
+    "message": "結果 $1 個"
+  },
+  "msgDone": {
+    "message": "$1 已生成完成。"
+  },
+  "msgFailed": {
+    "message": "$1 個失敗。"
+  },
+  "msgGeneric": {
+    "message": "生成已完成。"
+  },
+  "clickToOpen": {
+    "message": "點擊開啟 Higgsfield 分頁"
+  },
+  "statusRendering": {
+    "message": "生成中 $1 個"
+  },
+  "statusIdle": {
+    "message": "目前沒有正在生成的作業"
+  },
+  "statusTabs": {
+    "message": "正在關注 $1 個 Higgsfield 分頁"
+  },
+  "statusNoTab": {
+    "message": "沒有開啟的 Higgsfield 分頁"
+  },
+  "statusNoTabHint": {
+    "message": "開啟 Higgsfield 並開始生成，完成時會通知你。"
+  },
+  "btnOpenHiggsfield": {
+    "message": "開啟 Higgsfield"
+  },
+  "lastDone": {
+    "message": "上次完成於 $1"
+  },
+  "sectionAlerts": {
+    "message": "同時提醒方式"
+  },
+  "optSound": {
+    "message": "提示音"
+  },
+  "optSoundHint": {
+    "message": "完成或失敗時播放短提示音"
+  },
+  "optTitle": {
+    "message": "在分頁標題上標記"
+  },
+  "optTitleHint": {
+    "message": "在你查看前，標題前會顯示 ✅ 或 ❌"
+  },
+  "optFlash": {
+    "message": "工作列閃爍"
+  },
+  "optFlashHint": {
+    "message": "僅在你沒在看 Chrome 時閃爍"
+  },
+  "optAutoSwitch": {
+    "message": "切換到已完成的分頁"
+  },
+  "optAutoSwitchHint": {
+    "message": "如果你正在看 Chrome 的其他分頁，會切換到已完成的分頁"
+  },
+  "btnTest": {
+    "message": "傳送測試通知"
+  },
+  "testSent": {
+    "message": "已傳送測試通知。如未看到，請查看設定中的疑難排解。"
+  },
+  "testFailed": {
+    "message": "Chrome 無法顯示通知。請檢查是否允許 Chrome 通知。"
+  },
+  "btnSettings": {
+    "message": "設定"
+  },
+  "settingsTitle": {
+    "message": "設定"
+  },
+  "sectionLanguage": {
+    "message": "語言"
+  },
+  "langHint": {
+    "message": "用於通知和此畫面。"
+  },
+  "langAuto": {
+    "message": "自動（瀏覽器語言）"
+  },
+  "alertsLead": {
+    "message": "桌面通知一律開啟。請選擇同時使用的提醒方式。"
+  },
+  "sectionTest": {
+    "message": "檢查通知"
+  },
+  "testHint": {
+    "message": "立即傳送一則，看看在這台電腦上的樣子。"
+  },
+  "troubleTitle": {
+    "message": "疑難排解"
+  },
+  "troubleWin": {
+    "message": "Windows：設定 › 系統 › 通知，開啟 Google Chrome 並關閉勿擾模式。"
+  },
+  "troubleMac": {
+    "message": "macOS：系統設定 › 通知 › Google Chrome，開啟「允許通知」。"
+  },
+  "troubleReload": {
+    "message": "仍然沒有通知？請重新整理一次 Higgsfield 分頁。"
+  },
+  "privacyTitle": {
+    "message": "隱私權"
+  },
+  "privacyBody": {
+    "message": "僅在 higgsfield.ai 上執行。只在記憶體中讀取頁面已收到的作業狀態（ID 與進度），不會向任何地方傳送資料。僅設定儲存在 Chrome 同步儲存空間。"
+  },
+  "unofficial": {
+    "message": "非官方擴充功能，與 Higgsfield 無隸屬或認可關係。"
+  },
+  "welcomeTitle": {
+    "message": "安裝完成，可以開始使用了。"
+  },
+  "welcomeLead": {
+    "message": "只要在 Chrome 中保持 Higgsfield 分頁開啟即可。圖片或影片生成完成時，即使你在使用其他分頁或應用程式也會收到通知。"
+  },
+  "welcomeStep1": {
+    "message": "傳送測試通知，確認在這台電腦上能正常顯示。"
+  },
+  "welcomeStep2": {
+    "message": "在 Higgsfield 開始一次生成。已開啟的分頁也會被關注。"
+  },
+  "welcomeStep3": {
+    "message": "在拼圖圖示中釘選擴充功能，一鍵查看進度。"
+  }
+}

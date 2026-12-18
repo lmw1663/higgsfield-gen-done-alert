@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<title>Gen Done Alert</title>
+<link rel="stylesheet" href="ui.css">
+<style>
+  body { width: 312px; padding: 12px 14px 10px; }
+  .top { display: flex; align-items: center; justify-content: space-between; margin: 0 0 10px; }
+  .name { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 14px; font-weight: 600; }
+  .name img { border-radius: 6px; }
+  .group-label { margin: 16px 0 2px; color: var(--ink-2); font-size: 12px; }
+  .foot { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-top: 6px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .foot .note { margin: 0; text-align: right; }
+  /* Popup stays compact: hints live on the Settings page. */
+  .row { padding: 9px 0; }
+  .row-hint { display: none; }
+</style>
+</head>
+<body>
+  <header class="top">
+    <h1 class="name"><img src="icons/icon32.png" width="20" height="20" alt=""><span data-i18n="extShortName"></span></h1>
+    <button id="settings" class="icon-btn" data-i18n-aria="btnSettings" title="">
+      <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" aria-hidden="true">
+        <circle cx="10" cy="10" r="6.3" stroke-width="3" stroke-dasharray="2.47 2.48"/>
+        <circle cx="10" cy="10" r="5" stroke-width="1.6"/>
+        <circle cx="10" cy="10" r="1.9" stroke-width="1.6"/>
+      </svg>
+    </button>
+  </header>
+
+  <section class="monitor" aria-live="polite">
+    <div class="lamps" id="lamps"></div>
+    <p class="monitor-title" id="statusTitle"></p>
+    <p class="monitor-sub" id="statusSub"></p>
+    <button id="openHiggsfield" class="pill" data-i18n="btnOpenHiggsfield" hidden></button>
+  </section>
+
+  <p class="group-label" data-i18n="sectionAlerts"></p>
+  <div id="toggles"></div>
+
+  <footer class="foot">
+    <button id="test" class="btn-text" data-i18n="btnTest"></button>
+    <p id="note" class="note" role="status"></p>
+  </footer>
+
+  <template id="toggle-row">
+    <label class="row">
+      <span><span class="row-label"></span><span class="row-hint"></span></span>
+      <span class="switch"><input type="checkbox"><span class="track"></span></span>
+    </label>
+  </template>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

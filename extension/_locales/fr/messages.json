@@ -1,0 +1,155 @@
+{
+  "extName": {
+    "message": "Alerte de génération terminée pour Higgsfield"
+  },
+  "extShortName": {
+    "message": "Alerte de génération"
+  },
+  "extDescription": {
+    "message": "Notification, son et marque d'onglet quand votre image ou vidéo Higgsfield est prête. Extension non officielle."
+  },
+  "titleDone": {
+    "message": "✅ Génération Higgsfield terminée"
+  },
+  "titleFailed": {
+    "message": "❌ Échec de la génération Higgsfield"
+  },
+  "countVideo": {
+    "message": "$1 vidéo(s)"
+  },
+  "countImage": {
+    "message": "$1 image(s)"
+  },
+  "countOther": {
+    "message": "$1 résultat(s)"
+  },
+  "msgDone": {
+    "message": "$1 prêt(s)."
+  },
+  "msgFailed": {
+    "message": "$1 en échec."
+  },
+  "msgGeneric": {
+    "message": "Votre génération est prête."
+  },
+  "clickToOpen": {
+    "message": "Cliquez pour ouvrir l'onglet Higgsfield"
+  },
+  "statusRendering": {
+    "message": "$1 en cours"
+  },
+  "statusIdle": {
+    "message": "Aucune génération en cours"
+  },
+  "statusTabs": {
+    "message": "$1 onglet(s) Higgsfield surveillé(s)"
+  },
+  "statusNoTab": {
+    "message": "Aucun onglet Higgsfield ouvert"
+  },
+  "statusNoTabHint": {
+    "message": "Ouvrez Higgsfield et lancez une génération. Vous serez alerté à la fin."
+  },
+  "btnOpenHiggsfield": {
+    "message": "Ouvrir Higgsfield"
+  },
+  "lastDone": {
+    "message": "Dernière terminée $1"
+  },
+  "sectionAlerts": {
+    "message": "M'alerter aussi par"
+  },
+  "optSound": {
+    "message": "Son"
+  },
+  "optSoundHint": {
+    "message": "Un court carillon à la fin ou en cas d'échec"
+  },
+  "optTitle": {
+    "message": "Marquer le titre de l'onglet"
+  },
+  "optTitleHint": {
+    "message": "Ajoute ✅ ou ❌ jusqu'à ce que vous regardiez l'onglet"
+  },
+  "optFlash": {
+    "message": "Faire clignoter la barre des tâches"
+  },
+  "optFlashHint": {
+    "message": "Seulement quand vous n'êtes pas sur Chrome"
+  },
+  "optAutoSwitch": {
+    "message": "Basculer vers l'onglet terminé"
+  },
+  "optAutoSwitchHint": {
+    "message": "Si vous êtes sur un autre onglet Chrome, il passe à celui qui est terminé"
+  },
+  "btnTest": {
+    "message": "Envoyer une alerte test"
+  },
+  "testSent": {
+    "message": "Alerte test envoyée. Si elle n'est pas apparue, consultez Dépannage dans les paramètres."
+  },
+  "testFailed": {
+    "message": "Chrome n'a pas pu afficher l'alerte. Vérifiez que les notifications de Chrome sont autorisées."
+  },
+  "btnSettings": {
+    "message": "Paramètres"
+  },
+  "settingsTitle": {
+    "message": "Paramètres"
+  },
+  "sectionLanguage": {
+    "message": "Langue"
+  },
+  "langHint": {
+    "message": "Utilisée pour les alertes et ces écrans."
+  },
+  "langAuto": {
+    "message": "Automatique (langue du navigateur)"
+  },
+  "alertsLead": {
+    "message": "L'alerte de bureau est toujours active. Choisissez ce qui l'accompagne."
+  },
+  "sectionTest": {
+    "message": "Vérifier les alertes"
+  },
+  "testHint": {
+    "message": "Envoyez-en une pour voir son rendu sur cet ordinateur."
+  },
+  "troubleTitle": {
+    "message": "Dépannage"
+  },
+  "troubleWin": {
+    "message": "Windows : Paramètres › Système › Notifications. Activez Google Chrome et désactivez Ne pas déranger."
+  },
+  "troubleMac": {
+    "message": "macOS : Réglages Système › Notifications › Google Chrome. Activez Autoriser les notifications."
+  },
+  "troubleReload": {
+    "message": "Toujours pas d'alerte ? Actualisez une fois l'onglet Higgsfield."
+  },
+  "privacyTitle": {
+    "message": "Confidentialité"
+  },
+  "privacyBody": {
+    "message": "Fonctionne uniquement sur higgsfield.ai. Lit en mémoire l'état des tâches (id et progression) que la page reçoit déjà, et n'envoie rien nulle part. Seuls vos paramètres sont enregistrés, dans le stockage synchronisé de Chrome."
+  },
+  "unofficial": {
+    "message": "Extension non officielle, sans affiliation ni approbation de Higgsfield."
+  },
+  "welcomeTitle": {
+    "message": "Installée. Vous pouvez commencer."
+  },
+  "welcomeLead": {
+    "message": "Gardez un onglet Higgsfield ouvert dans Chrome. Quand une image ou une vidéo est prête, vous êtes alerté, même dans un autre onglet ou une autre application."
+  },
+  "welcomeStep1": {
+    "message": "Envoyez une alerte test pour la voir sur cet ordinateur."
+  },
+  "welcomeStep2": {
+    "message": "Lancez une génération sur Higgsfield. Les onglets déjà ouverts sont aussi surveillés."
+  },
+  "welcomeStep3": {
+    "message": "Épinglez l'extension depuis l'icône puzzle pour voir l'état en un clic."
+  }
+}

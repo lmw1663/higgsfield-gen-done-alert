@@ -1,0 +1,155 @@
+{
+  "extName": {
+    "message": "Fertig-Hinweis für Higgsfield"
+  },
+  "extShortName": {
+    "message": "Fertig-Hinweis"
+  },
+  "extDescription": {
+    "message": "Desktop-Hinweis, Ton und Tab-Markierung, sobald dein Higgsfield-Bild oder -Video fertig ist. Inoffiziell."
+  },
+  "titleDone": {
+    "message": "✅ Higgsfield-Generierung fertig"
+  },
+  "titleFailed": {
+    "message": "❌ Higgsfield-Generierung fehlgeschlagen"
+  },
+  "countVideo": {
+    "message": "$1 Video(s)"
+  },
+  "countImage": {
+    "message": "$1 Bild(er)"
+  },
+  "countOther": {
+    "message": "$1 Ergebnis(se)"
+  },
+  "msgDone": {
+    "message": "$1 fertig."
+  },
+  "msgFailed": {
+    "message": "$1 fehlgeschlagen."
+  },
+  "msgGeneric": {
+    "message": "Deine Generierung ist fertig."
+  },
+  "clickToOpen": {
+    "message": "Klicken, um den Higgsfield-Tab zu öffnen"
+  },
+  "statusRendering": {
+    "message": "$1 in Arbeit"
+  },
+  "statusIdle": {
+    "message": "Gerade wird nichts generiert"
+  },
+  "statusTabs": {
+    "message": "$1 Higgsfield-Tab(s) im Blick"
+  },
+  "statusNoTab": {
+    "message": "Kein Higgsfield-Tab geöffnet"
+  },
+  "statusNoTabHint": {
+    "message": "Öffne Higgsfield und starte eine Generierung. Du wirst benachrichtigt, wenn sie fertig ist."
+  },
+  "btnOpenHiggsfield": {
+    "message": "Higgsfield öffnen"
+  },
+  "lastDone": {
+    "message": "Zuletzt fertig $1"
+  },
+  "sectionAlerts": {
+    "message": "Zusätzlich benachrichtigen per"
+  },
+  "optSound": {
+    "message": "Ton"
+  },
+  "optSoundHint": {
+    "message": "Kurzer Ton bei Fertigstellung oder Fehler"
+  },
+  "optTitle": {
+    "message": "Tab-Titel markieren"
+  },
+  "optTitleHint": {
+    "message": "Zeigt ✅ oder ❌, bis du den Tab ansiehst"
+  },
+  "optFlash": {
+    "message": "Taskleiste blinken lassen"
+  },
+  "optFlashHint": {
+    "message": "Nur, wenn du gerade nicht in Chrome bist"
+  },
+  "optAutoSwitch": {
+    "message": "Zum fertigen Tab wechseln"
+  },
+  "optAutoSwitchHint": {
+    "message": "Bist du in einem anderen Chrome-Tab, wechselt es zum fertigen"
+  },
+  "btnTest": {
+    "message": "Test-Hinweis senden"
+  },
+  "testSent": {
+    "message": "Test-Hinweis gesendet. Nicht gesehen? Sieh unter Fehlerbehebung in den Einstellungen nach."
+  },
+  "testFailed": {
+    "message": "Chrome konnte den Hinweis nicht anzeigen. Prüfe, ob Benachrichtigungen für Chrome erlaubt sind."
+  },
+  "btnSettings": {
+    "message": "Einstellungen"
+  },
+  "settingsTitle": {
+    "message": "Einstellungen"
+  },
+  "sectionLanguage": {
+    "message": "Sprache"
+  },
+  "langHint": {
+    "message": "Gilt für Hinweise und diese Seiten."
+  },
+  "langAuto": {
+    "message": "Automatisch (Browsersprache)"
+  },
+  "alertsLead": {
+    "message": "Der Desktop-Hinweis ist immer an. Wähle, was dazukommt."
+  },
+  "sectionTest": {
+    "message": "Hinweise prüfen"
+  },
+  "testHint": {
+    "message": "Sende jetzt einen, um zu sehen, wie er auf diesem Computer aussieht."
+  },
+  "troubleTitle": {
+    "message": "Fehlerbehebung"
+  },
+  "troubleWin": {
+    "message": "Windows: Einstellungen › System › Benachrichtigungen. Google Chrome einschalten und „Nicht stören“ ausschalten."
+  },
+  "troubleMac": {
+    "message": "macOS: Systemeinstellungen › Mitteilungen › Google Chrome. „Mitteilungen erlauben“ einschalten."
+  },
+  "troubleReload": {
+    "message": "Immer noch kein Hinweis? Lade den Higgsfield-Tab einmal neu."
+  },
+  "privacyTitle": {
+    "message": "Datenschutz"
+  },
+  "privacyBody": {
+    "message": "Läuft nur auf higgsfield.ai. Liest im Speicher den Auftragsstatus (ID und Fortschritt), den die Seite ohnehin erhält, und sendet nichts irgendwohin. Nur deine Einstellungen werden im Chrome-Sync-Speicher gesichert."
+  },
+  "unofficial": {
+    "message": "Inoffizielle Erweiterung, nicht mit Higgsfield verbunden oder von Higgsfield unterstützt."
+  },
+  "welcomeTitle": {
+    "message": "Installiert. Du kannst loslegen."
+  },
+  "welcomeLead": {
+    "message": "Lass einfach einen Higgsfield-Tab in Chrome offen. Sobald ein Bild oder Video fertig ist, wirst du benachrichtigt, auch wenn du in einem anderen Tab oder Programm bist."
+  },
+  "welcomeStep1": {
+    "message": "Sende einen Test-Hinweis, um ihn auf diesem Computer zu sehen."
+  },
+  "welcomeStep2": {
+    "message": "Starte eine Generierung auf Higgsfield. Bereits offene Tabs werden ebenfalls erfasst."
+  },
+  "welcomeStep3": {
+    "message": "Hefte die Erweiterung über das Puzzle-Symbol an, um den Status mit einem Klick zu sehen."
+  }
+}

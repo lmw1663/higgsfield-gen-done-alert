@@ -1,0 +1,155 @@
+{
+  "extName": {
+    "message": "생성 완료 알림 for Higgsfield"
+  },
+  "extShortName": {
+    "message": "생성 완료 알림"
+  },
+  "extDescription": {
+    "message": "Higgsfield 이미지·영상 생성이 끝나면 PC 알림, 소리, 탭 표시로 알려 줘요. 비공식 확장이며 Higgsfield와 관련이 없어요."
+  },
+  "titleDone": {
+    "message": "✅ Higgsfield 생성 완료"
+  },
+  "titleFailed": {
+    "message": "❌ Higgsfield 생성 실패"
+  },
+  "countVideo": {
+    "message": "영상 $1개"
+  },
+  "countImage": {
+    "message": "이미지 $1개"
+  },
+  "countOther": {
+    "message": "결과물 $1개"
+  },
+  "msgDone": {
+    "message": "$1 생성이 끝났어요."
+  },
+  "msgFailed": {
+    "message": "$1개는 실패했어요."
+  },
+  "msgGeneric": {
+    "message": "생성이 끝났어요."
+  },
+  "clickToOpen": {
+    "message": "클릭하면 Higgsfield 탭으로 이동해요"
+  },
+  "statusRendering": {
+    "message": "생성 중 $1개"
+  },
+  "statusIdle": {
+    "message": "지금 생성 중인 작업이 없어요"
+  },
+  "statusTabs": {
+    "message": "Higgsfield 탭 $1개에서 확인 중"
+  },
+  "statusNoTab": {
+    "message": "열려 있는 Higgsfield 탭이 없어요"
+  },
+  "statusNoTabHint": {
+    "message": "Higgsfield를 열고 생성을 시작하면, 끝났을 때 알려 드려요."
+  },
+  "btnOpenHiggsfield": {
+    "message": "Higgsfield 열기"
+  },
+  "lastDone": {
+    "message": "마지막 완료 $1"
+  },
+  "sectionAlerts": {
+    "message": "함께 받을 알림"
+  },
+  "optSound": {
+    "message": "소리"
+  },
+  "optSoundHint": {
+    "message": "완료하거나 실패하면 짧은 소리가 나요"
+  },
+  "optTitle": {
+    "message": "탭 제목에 표시"
+  },
+  "optTitleHint": {
+    "message": "탭을 볼 때까지 제목 앞에 ✅ 또는 ❌가 붙어요"
+  },
+  "optFlash": {
+    "message": "작업표시줄 깜빡임"
+  },
+  "optFlashHint": {
+    "message": "크롬을 보고 있지 않을 때만 깜빡여요"
+  },
+  "optAutoSwitch": {
+    "message": "완료되면 그 탭으로 이동"
+  },
+  "optAutoSwitchHint": {
+    "message": "크롬에서 다른 탭을 보고 있으면 완료된 탭으로 바꿔 줘요"
+  },
+  "btnTest": {
+    "message": "테스트 알림 보내기"
+  },
+  "testSent": {
+    "message": "테스트 알림을 보냈어요. 안 보였다면 환경설정의 문제 해결을 확인하세요."
+  },
+  "testFailed": {
+    "message": "크롬이 알림을 띄우지 못했어요. 크롬 알림이 허용돼 있는지 확인하세요."
+  },
+  "btnSettings": {
+    "message": "환경설정"
+  },
+  "settingsTitle": {
+    "message": "환경설정"
+  },
+  "sectionLanguage": {
+    "message": "언어"
+  },
+  "langHint": {
+    "message": "알림과 이 화면에 쓰이는 언어예요."
+  },
+  "langAuto": {
+    "message": "자동 (브라우저 언어)"
+  },
+  "alertsLead": {
+    "message": "PC 알림은 항상 켜져 있어요. 함께 받을 신호를 고르세요."
+  },
+  "sectionTest": {
+    "message": "알림 확인"
+  },
+  "testHint": {
+    "message": "지금 하나 보내서 이 컴퓨터에서 어떻게 보이는지 확인하세요."
+  },
+  "troubleTitle": {
+    "message": "문제 해결"
+  },
+  "troubleWin": {
+    "message": "Windows: 설정 › 시스템 › 알림에서 Google Chrome을 켜고 방해 금지를 꺼 주세요."
+  },
+  "troubleMac": {
+    "message": "macOS: 시스템 설정 › 알림 › Google Chrome에서 알림 허용을 켜 주세요."
+  },
+  "troubleReload": {
+    "message": "그래도 알림이 오지 않으면 Higgsfield 탭을 한 번 새로고침해 보세요."
+  },
+  "privacyTitle": {
+    "message": "개인정보"
+  },
+  "privacyBody": {
+    "message": "higgsfield.ai에서만 동작해요. 페이지가 이미 받는 작업 상태(작업 id와 진행 상태)만 메모리에서 확인하고, 어떤 데이터도 외부로 보내지 않아요. 설정값만 Chrome 동기화 저장소에 저장돼요."
+  },
+  "unofficial": {
+    "message": "비공식 확장이며 Higgsfield와 제휴하거나 승인받지 않았어요."
+  },
+  "welcomeTitle": {
+    "message": "설치했어요. 바로 쓸 수 있어요."
+  },
+  "welcomeLead": {
+    "message": "Chrome에서 Higgsfield 탭을 열어 두기만 하면 돼요. 이미지나 영상 생성이 끝나면 다른 탭이나 다른 프로그램을 쓰고 있어도 알려 드려요."
+  },
+  "welcomeStep1": {
+    "message": "테스트 알림을 보내서 이 컴퓨터에서 잘 뜨는지 확인하세요."
+  },
+  "welcomeStep2": {
+    "message": "Higgsfield에서 생성을 시작해 보세요. 이미 열려 있던 탭도 바로 감시해요."
+  },
+  "welcomeStep3": {
+    "message": "퍼즐 아이콘에서 확장을 고정하면 진행 상황을 한 번에 볼 수 있어요."
+  }
+}

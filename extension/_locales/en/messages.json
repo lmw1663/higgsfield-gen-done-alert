@@ -1,0 +1,155 @@
+{
+  "extName": {
+    "message": "Gen Done Alert for Higgsfield"
+  },
+  "extShortName": {
+    "message": "Gen Done Alert"
+  },
+  "extDescription": {
+    "message": "Desktop alert, sound and tab badge when your Higgsfield image or video is done. Unofficial; not affiliated with Higgsfield."
+  },
+  "titleDone": {
+    "message": "✅ Higgsfield generation finished"
+  },
+  "titleFailed": {
+    "message": "❌ Higgsfield generation failed"
+  },
+  "countVideo": {
+    "message": "$1 video(s)"
+  },
+  "countImage": {
+    "message": "$1 image(s)"
+  },
+  "countOther": {
+    "message": "$1 result(s)"
+  },
+  "msgDone": {
+    "message": "$1 ready."
+  },
+  "msgFailed": {
+    "message": "$1 failed."
+  },
+  "msgGeneric": {
+    "message": "Your generation is done."
+  },
+  "clickToOpen": {
+    "message": "Click to open the Higgsfield tab"
+  },
+  "statusRendering": {
+    "message": "Generating $1"
+  },
+  "statusIdle": {
+    "message": "Nothing generating right now"
+  },
+  "statusTabs": {
+    "message": "Watching $1 Higgsfield tab(s)"
+  },
+  "statusNoTab": {
+    "message": "No Higgsfield tab is open"
+  },
+  "statusNoTabHint": {
+    "message": "Open Higgsfield and start a generation. You'll get an alert when it's done."
+  },
+  "btnOpenHiggsfield": {
+    "message": "Open Higgsfield"
+  },
+  "lastDone": {
+    "message": "Last finished $1"
+  },
+  "sectionAlerts": {
+    "message": "Also alert me with"
+  },
+  "optSound": {
+    "message": "Sound"
+  },
+  "optSoundHint": {
+    "message": "A short chime when a job finishes or fails"
+  },
+  "optTitle": {
+    "message": "Mark the tab title"
+  },
+  "optTitleHint": {
+    "message": "Adds ✅ or ❌ until you look at the tab"
+  },
+  "optFlash": {
+    "message": "Flash the taskbar"
+  },
+  "optFlashHint": {
+    "message": "Only when you're not looking at Chrome"
+  },
+  "optAutoSwitch": {
+    "message": "Switch to the finished tab"
+  },
+  "optAutoSwitchHint": {
+    "message": "If you're on another Chrome tab, it jumps to the one that finished"
+  },
+  "btnTest": {
+    "message": "Send a test alert"
+  },
+  "testSent": {
+    "message": "Test alert sent. If you didn't see it, check Troubleshooting in Settings."
+  },
+  "testFailed": {
+    "message": "Chrome couldn't show the alert. Check that notifications are allowed for Chrome."
+  },
+  "btnSettings": {
+    "message": "Settings"
+  },
+  "settingsTitle": {
+    "message": "Settings"
+  },
+  "sectionLanguage": {
+    "message": "Language"
+  },
+  "langHint": {
+    "message": "Used for alerts and these screens."
+  },
+  "langAuto": {
+    "message": "Automatic (browser language)"
+  },
+  "alertsLead": {
+    "message": "The desktop alert is always on. Choose what comes with it."
+  },
+  "sectionTest": {
+    "message": "Check your alerts"
+  },
+  "testHint": {
+    "message": "Send one now to see how it looks on this computer."
+  },
+  "troubleTitle": {
+    "message": "Troubleshooting"
+  },
+  "troubleWin": {
+    "message": "Windows: Settings › System › Notifications. Turn on Google Chrome and turn off Do not disturb."
+  },
+  "troubleMac": {
+    "message": "macOS: System Settings › Notifications › Google Chrome. Turn on Allow notifications."
+  },
+  "troubleReload": {
+    "message": "Still no alert? Refresh the Higgsfield tab once."
+  },
+  "privacyTitle": {
+    "message": "Privacy"
+  },
+  "privacyBody": {
+    "message": "Runs only on higgsfield.ai. It reads the job state (id and progress) the page already receives, keeps it in memory, and sends nothing anywhere. Only your settings are saved, in Chrome sync storage."
+  },
+  "unofficial": {
+    "message": "Unofficial extension. Not affiliated with or endorsed by Higgsfield."
+  },
+  "welcomeTitle": {
+    "message": "Installed. You're ready."
+  },
+  "welcomeLead": {
+    "message": "Keep a Higgsfield tab open in Chrome. When an image or video finishes, you'll get an alert, even while you work in another tab or app."
+  },
+  "welcomeStep1": {
+    "message": "Send a test alert to see it on this computer."
+  },
+  "welcomeStep2": {
+    "message": "Start a generation on Higgsfield. Tabs that were already open are watched too."
+  },
+  "welcomeStep3": {
+    "message": "Pin the extension from the puzzle icon so the status is one click away."
+  }
+}

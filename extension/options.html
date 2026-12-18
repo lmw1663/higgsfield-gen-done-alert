@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gen Done Alert</title>
+<link rel="stylesheet" href="ui.css">
+<style>
+  body { font-size: 14px; }
+  main { max-width: 600px; margin: 0 auto; padding: 48px 24px 72px; }
+  .head { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  .head img { width: 40px; height: 40px; border-radius: 10px; }
+  .head h1 { margin: 0; font-size: 26px; line-height: 1.2; font-weight: 650; letter-spacing: -0.02em; }
+  .head p { margin: 2px 0 0; color: var(--ink-2); font-size: 13px; }
+
+  .welcome { margin-bottom: 36px; padding: 22px 22px 20px; }
+  .welcome .monitor-title { font-size: 20px; }
+  .welcome .monitor-sub { font-size: 14px; max-width: 46ch; margin-top: 6px; line-height: 1.55; }
+  .welcome ol { margin: 16px 0 0; padding-left: 20px; color: var(--monitor-ink); }
+  .welcome li { margin: 5px 0; padding-left: 2px; }
+  .welcome li::marker { color: var(--monitor-ink-2); }
+
+  section + section { margin-top: 34px; }
+  h2 { margin: 0 0 4px; font-size: 15px; font-weight: 600; }
+  .lead { margin: 0 0 10px; color: var(--ink-2); font-size: 13px; max-width: 60ch; }
+  .group {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-group);
+    padding: 2px 16px;
+  }
+  .group .row { padding: 13px 0; }
+
+  .select-wrap { position: relative; max-width: 320px; }
+  .select-wrap select {
+    width: 100%; appearance: none; padding: 10px 38px 10px 13px; border-radius: 10px;
+    border: 1px solid var(--line); background: var(--surface); cursor: pointer;
+  }
+  .select-wrap::after {
+    content: ""; position: absolute; right: 15px; top: 50%; width: 7px; height: 7px; margin-top: -5px;
+    border-right: 1.6px solid var(--ink-2); border-bottom: 1.6px solid var(--ink-2); transform: rotate(45deg);
+    pointer-events: none;
+  }
+  .test-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .test-row .note { margin: 0; flex: 1 1 200px; }
+
+  .plain { margin: 0; padding: 0; list-style: none; }
+  .plain li { padding: 11px 0; color: var(--ink); }
+  .plain li + li { border-top: 1px solid var(--line); }
+  .fine { margin: 10px 0 0; color: var(--ink-2); font-size: 12.5px; line-height: 1.55; max-width: 64ch; }
+</style>
+</head>
+<body>
+  <main>
+    <header class="head">
+      <img src="icons/icon128.png" alt="">
+      <div>
+        <h1 data-i18n="settingsTitle"></h1>
+        <p data-i18n="extName"></p>
+      </div>
+    </header>
+
+    <section class="monitor welcome" id="welcome" hidden>
+      <div class="lamps"><span class="lamp done"></span><span class="lamp"></span><span class="lamp"></span></div>
+      <p class="monitor-title" data-i18n="welcomeTitle"></p>
+      <p class="monitor-sub" data-i18n="welcomeLead"></p>
+      <ol>
+        <li data-i18n="welcomeStep1"></li>
+        <li data-i18n="welcomeStep2"></li>
+        <li data-i18n="welcomeStep3"></li>
+      </ol>
+      <button class="pill" id="welcomeTest" data-i18n="btnTest"></button>
+      <p class="monitor-sub" id="welcomeNote" role="status"></p>
+    </section>
+
+    <section aria-labelledby="h-lang">
+      <h2 id="h-lang" data-i18n="sectionLanguage"></h2>
+      <p class="lead" data-i18n="langHint"></p>
+      <div class="select-wrap"><select id="lang" aria-labelledby="h-lang"></select></div>
+    </section>
+
+    <section aria-labelledby="h-alerts">
+      <h2 id="h-alerts" data-i18n="sectionAlerts"></h2>
+      <p class="lead" data-i18n="alertsLead"></p>
+      <div class="group" id="toggles"></div>
+      <div class="test-row">
+        <button class="btn-solid" id="test" data-i18n="btnTest"></button>
+        <p class="note" id="note" role="status"></p>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-trouble">
+      <h2 id="h-trouble" data-i18n="troubleTitle"></h2>
+      <div class="group">
+        <ul class="plain">
+          <li data-i18n="troubleWin"></li>
+          <li data-i18n="troubleMac"></li>
+          <li data-i18n="troubleReload"></li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-privacy">
+      <h2 id="h-privacy" data-i18n="privacyTitle"></h2>
+      <p class="fine" data-i18n="privacyBody"></p>
+      <p class="fine" data-i18n="unofficial"></p>
+    </section>
+  </main>
+
+  <template id="toggle-row">
+    <label class="row">
+      <span><span class="row-label"></span><span class="row-hint"></span></span>
+      <span class="switch"><input type="checkbox"><span class="track"></span></span>
+    </label>
+  </template>
+
+  <script type="module" src="options.js"></script>
+</body>
+</html>

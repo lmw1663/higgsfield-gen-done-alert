@@ -1,0 +1,155 @@
+{
+  "extName": {
+    "message": "生成完了通知 for Higgsfield"
+  },
+  "extShortName": {
+    "message": "生成完了通知"
+  },
+  "extDescription": {
+    "message": "Higgsfieldの画像・動画の生成が終わるとデスクトップ通知、サウンド、タブ表示でお知らせします。非公式で、Higgsfieldとは無関係です。"
+  },
+  "titleDone": {
+    "message": "✅ Higgsfield 生成完了"
+  },
+  "titleFailed": {
+    "message": "❌ Higgsfield 生成失敗"
+  },
+  "countVideo": {
+    "message": "動画 $1件"
+  },
+  "countImage": {
+    "message": "画像 $1件"
+  },
+  "countOther": {
+    "message": "結果 $1件"
+  },
+  "msgDone": {
+    "message": "$1の生成が終わりました。"
+  },
+  "msgFailed": {
+    "message": "$1件が失敗しました。"
+  },
+  "msgGeneric": {
+    "message": "生成が終わりました。"
+  },
+  "clickToOpen": {
+    "message": "クリックでHiggsfieldのタブを開きます"
+  },
+  "statusRendering": {
+    "message": "生成中 $1件"
+  },
+  "statusIdle": {
+    "message": "生成中の作業はありません"
+  },
+  "statusTabs": {
+    "message": "Higgsfieldのタブ $1件を確認中"
+  },
+  "statusNoTab": {
+    "message": "Higgsfieldのタブが開いていません"
+  },
+  "statusNoTabHint": {
+    "message": "Higgsfieldを開いて生成を始めると、完了時にお知らせします。"
+  },
+  "btnOpenHiggsfield": {
+    "message": "Higgsfieldを開く"
+  },
+  "lastDone": {
+    "message": "最後の完了 $1"
+  },
+  "sectionAlerts": {
+    "message": "あわせて受け取る通知"
+  },
+  "optSound": {
+    "message": "サウンド"
+  },
+  "optSoundHint": {
+    "message": "完了・失敗時に短い音が鳴ります"
+  },
+  "optTitle": {
+    "message": "タブのタイトルに表示"
+  },
+  "optTitleHint": {
+    "message": "タブを見るまでタイトルに ✅ か ❌ が付きます"
+  },
+  "optFlash": {
+    "message": "タスクバーを点滅"
+  },
+  "optFlashHint": {
+    "message": "Chromeを見ていないときだけ点滅します"
+  },
+  "optAutoSwitch": {
+    "message": "完了したタブに切り替える"
+  },
+  "optAutoSwitchHint": {
+    "message": "Chromeで別のタブを見ていても、完了したタブに切り替えます"
+  },
+  "btnTest": {
+    "message": "テスト通知を送る"
+  },
+  "testSent": {
+    "message": "テスト通知を送りました。表示されない場合は設定のトラブルシューティングを確認してください。"
+  },
+  "testFailed": {
+    "message": "Chromeが通知を表示できませんでした。Chromeの通知が許可されているか確認してください。"
+  },
+  "btnSettings": {
+    "message": "設定"
+  },
+  "settingsTitle": {
+    "message": "設定"
+  },
+  "sectionLanguage": {
+    "message": "言語"
+  },
+  "langHint": {
+    "message": "通知とこの画面で使う言語です。"
+  },
+  "langAuto": {
+    "message": "自動（ブラウザの言語）"
+  },
+  "alertsLead": {
+    "message": "デスクトップ通知は常にオンです。あわせて受け取る合図を選んでください。"
+  },
+  "sectionTest": {
+    "message": "通知を確認"
+  },
+  "testHint": {
+    "message": "今すぐ1件送って、このPCでの表示を確認できます。"
+  },
+  "troubleTitle": {
+    "message": "トラブルシューティング"
+  },
+  "troubleWin": {
+    "message": "Windows: 設定 › システム › 通知 で Google Chrome をオンにし、応答不可をオフにしてください。"
+  },
+  "troubleMac": {
+    "message": "macOS: システム設定 › 通知 › Google Chrome で「通知を許可」をオンにしてください。"
+  },
+  "troubleReload": {
+    "message": "それでも通知が来ない場合は、Higgsfieldのタブを一度再読み込みしてください。"
+  },
+  "privacyTitle": {
+    "message": "プライバシー"
+  },
+  "privacyBody": {
+    "message": "higgsfield.ai でのみ動作します。ページが受け取るジョブの状態（IDと進行状況）をメモリ上で確認するだけで、データを外部に送信しません。保存されるのは設定のみ（Chrome同期ストレージ）です。"
+  },
+  "unofficial": {
+    "message": "非公式の拡張機能で、Higgsfieldとの提携や承認はありません。"
+  },
+  "welcomeTitle": {
+    "message": "インストール完了。すぐに使えます。"
+  },
+  "welcomeLead": {
+    "message": "ChromeでHiggsfieldのタブを開いておくだけです。画像や動画の生成が終わると、別のタブやアプリで作業中でもお知らせします。"
+  },
+  "welcomeStep1": {
+    "message": "テスト通知を送り、このPCで表示されるか確認します。"
+  },
+  "welcomeStep2": {
+    "message": "Higgsfieldで生成を始めてみましょう。すでに開いていたタブも監視します。"
+  },
+  "welcomeStep3": {
+    "message": "パズルアイコンから拡張機能を固定すると、状況をワンクリックで確認できます。"
+  }
+}
